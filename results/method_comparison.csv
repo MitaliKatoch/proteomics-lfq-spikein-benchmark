@@ -1,0 +1,6 @@
+normalisation,summarisation,imputation,test,proteins_tested,UPS_tested,significant,true_positives,false_positives,observed_FDP,sensitivity,median_log2FC_UPS,median_log2FC_yeast
+median,median_polish,none,moderated,1360,30,16,16,0,0.0,0.5333333333333333,1.3246525144527492,-0.014260029995726953
+median,median_polish,none,ordinary t,1360,30,2,2,0,0.0,0.06666666666666667,1.3246525144527492,-0.014260029995726953
+median,mean,none,moderated,1360,30,3,3,0,0.0,0.1,0.8722441651881949,-0.003678437584971661
+none,median_polish,none,moderated,1360,30,18,18,0,0.0,0.6,1.303619113414376,-0.03905568666835091
+median,median_polish,MinProb,moderated,1469,36,15,13,2,0.13333333333333333,0.3611111111111111,1.3710485497180844,-0.015917309161071813

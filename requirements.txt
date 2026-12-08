@@ -1,0 +1,11 @@
+inmoose==0.9.1
+ipykernel==7.4.0
+matplotlib==3.11.2
+nbconvert==7.17.2
+numpy==2.5.5
+pandas==2.3.3
+pytest==9.2.0
+scipy==1.18.1
+seaborn==0.13.2
+statsmodels==0.15.0
+jupyter
